@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&background=000000FD&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I%E2%80%99m+Mostafa+Ahmed;AI+Engineer+%C2%B7+RAG+%26+LLM+Apps;Python+%C2%B7+FastAPI+%C2%B7+LangChain)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&background=000000FD&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I%E2%80%99m+Mostafa+Ahmed;AI+Engineer+%C2%B7+RAG%2C+LLM+Apps+%26+Agents;Python+%C2%B7+FastAPI+%C2%B7+LangChain)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://github.com/mostafa-3bdelaal"><img src="https://img.shields.io/badge/GitHub-mostafa--3bdelaal-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -9,7 +9,7 @@
 
 I'm an AI engineer building LLM applications end to end: retrieval pipelines, RAG services and automation agents. I work mostly in Python with FastAPI, LangChain and vector databases, and I care about answers that come from real documents rather than the model's own memory.
 
-- 💼 Junior AI Engineer at **Mogazef**, working on a RAG assistant over company documents and an Arabic customer-sentiment pipeline.
+- 💼 Junior AI Engineer at **Mogazef**: a RAG assistant over company documents, an Arabic customer-sentiment pipeline, and the n8n agent that automates it.
 - 🎓 Final-year **Artificial Intelligence** student at the Arab Open University, Cairo.
 - 🩺 Graduation project: diabetic retinopathy detection and diabetes risk prediction.
 
@@ -39,6 +39,17 @@ I'm an AI engineer building LLM applications end to end: retrieval pipelines, RA
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**AI Agents & Automation**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Tool calling](https://img.shields.io/badge/Tool_calling-4B8BBE?style=flat-square)
+![Agent workflows](https://img.shields.io/badge/Agent_workflows-FF6F61?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+
+<sub>n8n and the agent automation are from my work at Mogazef. LangGraph, CrewAI and AutoGen I have studied and built with on my own, not shipped in production.</sub>
 
 **LLM apps & backend**
 
@@ -125,9 +136,9 @@ The design stage is complete; implementation is in progress.
 
 **Junior AI Engineer, Mogazef** · 2026 – Present
 
-- RAG assistant over company documents: FastAPI, vector search and LLM generation.
-- Arabic customer-sentiment analysis pipeline.
-- AI agent built with n8n inside the sentiment workflow.
+- **RAG assistant** over company documents: FastAPI backend, vector search and LLM generation.
+- **Arabic customer-sentiment analysis** pipeline.
+- **AI agent built in n8n** that runs the customer-sentiment workflow end to end, with tool calling and agent-style steps.
 
 ---
 
