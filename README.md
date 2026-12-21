@@ -69,12 +69,14 @@ I'm an AI engineer building LLM applications end to end: retrieval pipelines, RA
 <table>
 <tr>
 <td width="50%" valign="top">
+
 <a href="https://github.com/mostafa-3bdelaal/mini-rag"><img src="assets/mini-rag.png" width="100%" alt="mini-rag"></a>
 <b>mini-rag</b><br>
 Modular RAG API: upload documents into a project, chunk and index them, then search the index or get an answer. Pluggable LLM providers (OpenAI, Cohere, Groq) and vector stores (Qdrant, Postgres + pgvector), bilingual English/Arabic RAG prompts, SQLAlchemy models with Alembic migrations.
 <br><code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Qdrant</code> <code>SQLAlchemy</code> <code>Groq</code>
 </td>
 <td width="50%" valign="top">
+
 <a href="https://github.com/mostafa-3bdelaal/RAG-PDF-Chatbot-Streamlit"><img src="assets/rag-pdf-chatbot.png" width="100%" alt="RAG PDF Chatbot"></a>
 <b>RAG PDF Chatbot</b><br>
 Upload a PDF and ask questions about it. Answers are built only from that document.
@@ -83,32 +85,36 @@ Upload a PDF and ask questions about it. Answers are built only from that docume
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/mostafa-3bdelaal/Vehicle-Speed-Estimation-System"><img src="assets/vehicle-speed.png" width="100%" alt="Vehicle Speed Estimation"></a>
+<b>Vehicle Speed Estimation</b><br>
+Detects and tracks vehicles in traffic video, then estimates each one's speed in km/h from a perspective-corrected view of the road.
+<br><code>YOLOv8</code> <code>ByteTrack</code> <code>Supervision</code> <code>OpenCV</code>
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/mostafa-3bdelaal/Translation"><img src="assets/translation.png" width="100%" alt="Translation"></a>
 <b>Translation</b><br>
 Detects the input language and translates between English and 11 other languages.
 <br><code>Gradio</code> <code>Hugging Face</code> <code>langdetect</code>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
+
 <a href="https://github.com/mostafa-3bdelaal/speech-to-text"><img src="assets/speech-to-text.png" width="100%" alt="Speech to Text"></a>
 <b>Speech to Text</b><br>
 Records from the microphone and transcribes Egyptian Arabic speech in the browser.
 <br><code>Streamlit</code> <code>SpeechRecognition</code>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
+
 <a href="https://github.com/mostafa-3bdelaal/Summarization_Model"><img src="assets/summarization.png" width="100%" alt="Summarization Model"></a>
 <b>Summarization Model</b><br>
 Text summarization with a transformer model.
 <br><code>Transformers</code> <code>PyTorch</code>
 </td>
-</tr><td width="50%" valign="top">
-<a href="https://github.com/mostafa-3bdelaal/Smart-Sight"><img src="assets/smart-sight.png" width="100%" alt="Smart-Sight"></a>
-<b>Smart-Sight</b><br>
-Real-time object detection with distance estimation, colour alerts and optional sound warnings for nearby objects.
-<br><code>YOLOv8</code> <code>OpenCV</code>
-</td>
-
+</tr>
 </table>
 
 <sub>mini-rag was built while following Abu Bakr Soliman's mini-RAG course.</sub>
