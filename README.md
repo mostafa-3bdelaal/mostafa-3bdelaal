@@ -71,8 +71,8 @@ I'm an AI engineer building LLM applications end to end: retrieval pipelines, RA
 <td width="50%" valign="top">
 <a href="https://github.com/mostafa-3bdelaal/mini-rag"><img src="assets/mini-rag.png" width="100%" alt="mini-rag"></a>
 <b>mini-rag</b><br>
-Modular RAG API: upload documents into a project, index them in Qdrant, then search the index or get an answer.
-<br><code>FastAPI</code> <code>MongoDB</code> <code>Qdrant</code> <code>Groq</code>
+Modular RAG API: upload documents into a project, chunk and index them, then search the index or get an answer. Pluggable LLM providers (OpenAI, Cohere, Groq) and vector stores (Qdrant, Postgres + pgvector), bilingual English/Arabic RAG prompts, SQLAlchemy models with Alembic migrations.
+<br><code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Qdrant</code> <code>SQLAlchemy</code> <code>Groq</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mostafa-3bdelaal/RAG-PDF-Chatbot-Streamlit"><img src="assets/rag-pdf-chatbot.png" width="100%" alt="RAG PDF Chatbot"></a>
