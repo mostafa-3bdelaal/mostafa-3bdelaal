@@ -49,7 +49,6 @@ I'm an AI engineer building LLM applications end to end: retrieval pipelines, RA
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
-<sub>n8n and the agent automation are from my work at Mogazef. LangGraph, CrewAI and AutoGen: studied and familiar, not used in production.</sub>
 
 **LLM apps & backend**
 
@@ -138,7 +137,7 @@ The design stage is complete; implementation is in progress.
 
 - **RAG assistant** over company documents: FastAPI backend, vector search and LLM generation.
 - **Arabic customer-sentiment analysis** pipeline.
-- **AI agent built in n8n** that runs the customer-sentiment workflow end to end, with tool calling and agent-style steps.
+- **AI agent built in n8n** that runs the customer-sentiment workflow end to end.
 
 ---
 
