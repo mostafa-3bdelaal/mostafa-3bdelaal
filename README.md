@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&background=000000FD&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B%2C+I%E2%80%99m+Mostafa+Ahmed;AI+Engineer+%C2%B7+RAG+%26+LLM+Apps;Python+%C2%B7+FastAPI+%C2%B7+LangChain)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&background=000000FD&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I%E2%80%99m+Mostafa+Ahmed;AI+Engineer+%C2%B7+RAG+%26+LLM+Apps;Python+%C2%B7+FastAPI+%C2%B7+LangChain)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://github.com/mostafa-3bdelaal"><img src="https://img.shields.io/badge/GitHub-mostafa--3bdelaal-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -18,8 +18,7 @@ I'm an AI engineer building LLM applications end to end: retrieval pipelines, RA
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mostafa-3bdelaal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6F61&icon_color=3776AB&text_color=C9D1D9&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafa-3bdelaal&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF6F61&text_color=C9D1D9" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=mostafa-3bdelaal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6F61&icon_color=3776AB&text_color=C9D1D9&rank_icon=github" alt="Mostafa's GitHub stats">
 </p>
 
 ---
