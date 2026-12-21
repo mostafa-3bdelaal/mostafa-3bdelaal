@@ -97,18 +97,18 @@ Records from the microphone and transcribes Egyptian Arabic speech in the browse
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mostafa-3bdelaal/Smart-Sight"><img src="assets/smart-sight.png" width="100%" alt="Smart-Sight"></a>
-<b>Smart-Sight</b><br>
-Real-time object detection with distance estimation, colour alerts and optional sound warnings for nearby objects.
-<br><code>YOLOv8</code> <code>OpenCV</code>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/mostafa-3bdelaal/Summarization_Model"><img src="assets/summarization.png" width="100%" alt="Summarization Model"></a>
 <b>Summarization Model</b><br>
 Text summarization with a transformer model.
 <br><code>Transformers</code> <code>PyTorch</code>
 </td>
-</tr>
+</tr><td width="50%" valign="top">
+<a href="https://github.com/mostafa-3bdelaal/Smart-Sight"><img src="assets/smart-sight.png" width="100%" alt="Smart-Sight"></a>
+<b>Smart-Sight</b><br>
+Real-time object detection with distance estimation, colour alerts and optional sound warnings for nearby objects.
+<br><code>YOLOv8</code> <code>OpenCV</code>
+</td>
+
 </table>
 
 <sub>mini-rag was built while following Abu Bakr Soliman's mini-RAG course.</sub>
