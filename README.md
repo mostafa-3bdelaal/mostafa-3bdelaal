@@ -49,7 +49,7 @@ I'm an AI engineer building LLM applications end to end: retrieval pipelines, RA
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
-<sub>n8n and the agent automation are from my work at Mogazef. LangGraph, CrewAI and AutoGen I have studied and built with on my own, not shipped in production.</sub>
+<sub>n8n and the agent automation are from my work at Mogazef. LangGraph, CrewAI and AutoGen: studied and familiar, not used in production.</sub>
 
 **LLM apps & backend**
 
